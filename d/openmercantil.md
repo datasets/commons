@@ -2,6 +2,15 @@
 title: "OpenMercantil: Spanish public mercantile data reuse"
 created: 2026-07-04
 homepage: https://openmercantil.es/
+type: dataset
+publisher: OpenMercantil (independent; submitted by its own team)
+licence: CC-BY-4.0
+licence_url: https://openmercantil.es/
+access: [download, api, web]
+formats: []
+screenshot:                 # current image is the site's own OG image; replace with our own
+collections: []
+status: stub                # body is publisher copy; rewrite in our voice (factory-but.15.6)
 ---
 
 <img width="1200" alt="OpenMercantil" src="https://openmercantil.es/assets/img/og-default.png" />

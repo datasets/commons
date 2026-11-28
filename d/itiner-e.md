@@ -3,6 +3,15 @@ title: "Itiner-e: A high-resolution dataset of roads of the Roman Empire"
 created: 2025-12-10
 published: 2025-11-06
 homepage: https://itiner-e.org/
+type: dataset
+publisher: Itiner-e project (paper in Scientific Data, 2025)
+licence: unknown            # not stated on the Zenodo record
+licence_url: https://zenodo.org/records/17122148
+access: [download, web]
+formats: [geojson, gpkg, shp]
+screenshot:                 # current image is hot-linked; replace with our own
+collections: []
+status: stub
 ---
 
 <img width="2673" height="1890" alt="image" src="https://github.com/user-attachments/assets/b18d4432-b23a-4725-b201-09a76449b4d1" />
