@@ -1,9 +1,9 @@
 ---
 title: Economic Data
 description: A collection of economic indicators available on DataHub.
-keywords: economic statistics, examples of economic indicators, explore data by country, basic economic indicators, US economic data, UK economic data, World Bank data, building permits, ADU, housing construction
+keywords: economic statistics, examples of economic indicators, explore data by country, basic economic indicators, US economic data, UK economic data, World Bank data, building permits, ADU, housing construction, job reposts, labor market
 date: 2018-06-06
-modified: 2026-08-24
+modified: 2026-12-04
 ---
 
 On this page, we summarize all available economic data (or economic statistics) on DataHub. Users can find various examples of economic indicators or explore data by country. The page is curated and updated on regular basis so don't forget to bookmark it!
@@ -70,3 +70,7 @@ IMF World Economic Outlook (WEO) database. The source database is made of annual
 ## U.S. City Building Permit Timelines
 
 The [permittimelines dataset](https://github.com/asafichaki/permittimelines) measures how long residential garage-to-ADU conversion permits waited between application and issuance in Los Angeles, San Diego, San Francisco and Seattle: 64,427 records prepared from each city's official open-data portal, with application-year cohort completion rates and small-cell-suppressed aggregates. CC BY 4.0, with a reproducible build script, data package, and documented method rules and caveats. Also available as an R package and a [Hugging Face dataset](https://huggingface.co/datasets/RENOLOGY/permittimelines).
+
+## Job Repost and Ghost Jobs Open Dataset
+
+The [Job Repost & Ghost Jobs Open Dataset](https://github.com/urbanodx/job-repost-tracker-data) measures how often active job ads return after an earlier ad at the same employer closed under a different requisition ID, plus listing longevity at 30, 60, and 90+ days. Updated weekly from 675,000+ active roles across 12 ATS platforms and public employment feeds, broken down by platform, role group, and country. Published under CC BY 4.0 with reproducible update scripts, UTF-8 CSV and JSON exports, documented methodology caveats, and a [live interactive table](https://jobsdato.com/data/ghost-jobs-and-reposts).
