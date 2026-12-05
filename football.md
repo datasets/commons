@@ -48,6 +48,7 @@ _Where's the open football data?_
 - [milkysunshine91/sport_db.Football :octocat:](https://github.com/milkysunshine91/sport_db.Football) - general purpose football database
 - [orlandoaleman/FootballAppResources :octocat:](https://github.com/orlandoaleman/FootballAppResources)
 - [European Football Draws and Home Advantage, 2020–24](https://github.com/gimlak/european-football-home-advantage) - CC0 CSVs with 7,230 full-time results and reproducible home-win, draw and away-win summaries across 20 league-seasons in five European leagues. Derived from OpenFootball.
+- [Football & Basketball Results (Jingbifen)](https://github.com/marksixdata/football-basketball-results) - Football results for 50 competitions and basketball results for 4 leagues with English and Chinese team names, kickoff times and half-time scores in CSV, updated daily. CC BY 4.0. Site: https://jingbifen.net
 
 ## UEFA Coefficients
 
