@@ -29,4 +29,4 @@ The [California Assisted Living Waiver county tracker](https://californiacarecom
 
 ## US Healthcare Job Postings and Posted Pay
 
-[US healthcare job postings and posted pay](https://doi.org/10.5281/zenodo.23395728) is an open dataset (CC BY 4.0) of how many healthcare jobs are open by kind of job and employer, and the hourly pay employers post, read from the career sites of 270 US hospitals and health systems. CSV files and a README are on Zenodo. The same data is served as a free JSON and CSV API with an OpenAPI spec by [CareJobs.Now](https://carejobs.now/data).
+[US healthcare job postings and posted pay](https://doi.org/10.5281/zenodo.23395728) - counts of open healthcare jobs by job type, employer and state, with the hourly pay employers post, read from the career sites of about 270 US hospitals and health systems (snapshot of 15 October 2026). CSV, CC BY 4.0. Published by the CareJobs.Now job board, which also serves daily figures as a free JSON API with no key ([roles.json](https://carejobs.now/roles.json), [pay.json](https://carejobs.now/pay.json)).

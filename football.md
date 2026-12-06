@@ -43,8 +43,7 @@ _Where's the open football data?_
 
 ## Club leagues (many countries)
 
-- [Football Match Results and Goal Timing, 91 Leagues (Zenodo, DOI 10.5281/zenodo.22295583)](https://doi.org/10.5281/zenodo.22295583) - 76,928 matches from 91 leagues in 41 countries (2022-2026), incl. lower divisions and four women's leagues, with half-time and full-time scores and the minute of every goal; CSV, CC BY 4.0
-- [Football Charts API](https://www.football-charts.com/developers) - free REST API for the same leagues: results, standings, fixtures and goal timing, updated daily; no key needed for the current season
+- [Football Match Results and Goal Timing, 92 Leagues](https://doi.org/10.5281/zenodo.22295583) - 76,991 matches from 92 leagues in 42 countries (2023–2026), including lower divisions and four women's leagues, with half-time and full-time scores and the minute of every goal; CSV, CC BY 4.0
 
 ## Misc
 
