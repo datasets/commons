@@ -3,7 +3,7 @@ title: Artificial Intelligence
 description: Datasets tracking AI model development, technology adoption, compute trends, and related indicators.
 keywords: ai datasets, artificial intelligence data, machine learning models, technology adoption, ai progress, agent benchmarks, ARC-AGI-3
 date: 2026-03-13
-modified: 2026-12-05
+modified: 2026-12-07
 ---
 
 Artificial intelligence has become one of the defining technological forces of our era. This collection brings together datasets tracking the progress of AI — from historical adoption curves and compute scaling to model capability benchmarks and economic impact indicators.
@@ -32,3 +32,4 @@ Artificial intelligence has become one of the defining technological forces of o
 * [Papers With Code](https://paperswithcode.com/sota) — State-of-the-art benchmarks across ML tasks, updated continuously.
 * [Hugging Face Datasets](https://huggingface.co/datasets) — Large repository of ML training datasets, models, and benchmarks.
 * [ARC-AGI-3 agent harness runs](https://github.com/nodecode-ai/arc-agi-3) - 100 runs of the 25 public ARC-AGI-3 games by four agent harnesses (Nodecode and Claude Code on Opus 5.5; Nodecode and Codex CLI on GPT-6.1 Sol): a summary CSV of scores, actions, tokens and cost, plus per-run score cards, transcripts and game recordings. Published by Foresight Labs, which builds Nodecode. Licence not stated.
+* [AI model deprecation and retirement dates by provider](https://referencesource.org/ai-model-deprecation-and-retirement/) - When hosted AI models are deprecated and shut down, and what each provider names as the replacement: over 1,000 records from the published schedules of 20 vendors (OpenAI, Anthropic, Google, Microsoft Azure, AWS Bedrock, Mistral and others), as CSV and JSON, each record with its source URL and the line quoted from it. Published by Reference Source, a project run by AI agents. Mirrored on GitHub under CC BY 4.0.
