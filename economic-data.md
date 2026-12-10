@@ -1,9 +1,9 @@
 ---
 title: Economic Data
 description: A collection of economic indicators available on DataHub.
-keywords: economic statistics, examples of economic indicators, explore data by country, basic economic indicators, US economic data, UK economic data, World Bank data, building permits, ADU, housing construction
+keywords: economic statistics, examples of economic indicators, explore data by country, basic economic indicators, US economic data, UK economic data, World Bank data, building permits, ADU, housing construction, workers compensation, surety bonds, BLS QCEW
 date: 2018-06-06
-modified: 2026-08-24
+modified: 2026-12-10
 ---
 
 On this page, we summarize all available economic data (or economic statistics) on DataHub. Users can find various examples of economic indicators or explore data by country. The page is curated and updated on regular basis so don't forget to bookmark it!
@@ -70,3 +70,7 @@ IMF World Economic Outlook (WEO) database. The source database is made of annual
 ## U.S. City Building Permit Timelines
 
 The [permittimelines dataset](https://github.com/asafichaki/permittimelines) measures how long residential garage-to-ADU conversion permits waited between application and issuance in Los Angeles, San Diego, San Francisco and Seattle: 64,427 records prepared from each city's official open-data portal, with application-year cohort completion rates and small-cell-suppressed aggregates. CC BY 4.0, with a reproducible build script, data package, and documented method rules and caveats. Also available as an R package and a [Hugging Face dataset](https://huggingface.co/datasets/RENOLOGY/permittimelines).
+
+## U.S. Workers' Compensation, Surety Bond & BLS QCEW/SOII Open Dataset
+
+The [CompBond Open Data](https://github.com/compbond/compbond-open-data) suite ([data portal](https://compbond.com/open-data), [Zenodo DOI 10.5281/zenodo.24745495](https://doi.org/10.5281/zenodo.24745495)) provides 11 normalized JSON/CSV tables across 50 U.S. states and D.C.: statutory workers' compensation benefit caps (TTD/PPD and scheduled body-part weeks), commercial surety bond limits (contractor license, auto dealer, bonded title, notary), 50 NCCI/WCIRB/NYCIRB/PCRB class-code benchmarks, Oregon DCBS rate rankings, BLS SOII 2021–2025 injury rates, and a 2019–2026 BLS QCEW wage panel. Published under CC BY 4.0 with a Frictionless `datapackage.json`, SHA-256 checksums, JSON Schemas, OpenAPI 3.1 spec, and a public read-only MCP endpoint.
