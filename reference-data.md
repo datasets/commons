@@ -3,7 +3,7 @@ title: Reference Data
 description: Easy-to-use reference data in CSV and JSON formats.
 keywords: Country list, S&P 500 companies, Language codes, World cities, Airport codes, Country codes, Currency codes, UN Locode
 date: 2018-06-06
-modified: 2018-06-19
+modified: 2026-12-11
 ---
 
 This page is the place where you can find all reference data available on DataHub. Each dataset is easy-to-use and includes instructions on how to use it in different tools and programming languages.
@@ -177,3 +177,8 @@ List of companies in the NYSE, and other exchanges:
 List of companies in the NASDAQ exchanges:
 
 [core/nasdaq-listings](https://datahub.io/core/nasdaq-listings)
+
+## Visa requirements by passport (Border Index)
+
+- [Border Index Visa Rule Matrix (Zenodo, DOI 10.5281/zenodo.24912345)](https://doi.org/10.5281/zenodo.24912345) - 310 passport × destination visa rules (10 passports across 31 destinations) with verbatim official quotes (225 quote-verified), check dates, three-state absence flags (`not_named`), and `is_citizen_return` markers; CSV, JSONL and Frictionless `datapackage.json`, CC BY 4.0.
+- [Dataset page & mirror](https://borderindex.com/dataset/) · [GitHub repository :octocat:](https://github.com/liweitan2046-cyber/borderindex-visa-rules)
