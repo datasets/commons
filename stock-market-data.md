@@ -1,9 +1,9 @@
 ---
 title: Stock Market Data
 description: Find and Explore ready-to-use Stock Market Datasets.
-keywords: stock data, s&p 500, finance vix, oil prices, natural gas prices, gold prices, nyse listings, nasdaq listings
+keywords: stock data, s&p 500, finance vix, oil prices, natural gas prices, gold prices, nyse listings, nasdaq listings, sec edgar, geographic revenue, segment reporting
 date: 2018-06-07
-modified: 2024-09-24
+modified: 2026-12-11
 ---
 
 ## S&P 500 companies
@@ -59,3 +59,11 @@ Time series of major Natural Gas Prices including US Henry Hub. Data comes from 
 Monthly gold prices since 1950 in USD (London market). Data is sourced from the Bundesbank:
 
 [core/gold-prices](https://datahub.io/core/gold-prices)
+
+## SEC EDGAR Geographic Revenue Breakdowns
+
+Geographic revenue breakdowns for 353 US-listed companies, FY2023 to FY2026, parsed from SEC EDGAR 10-K and 20-F filings (XBRL): 9,417 revenue lines with company, fiscal year, country or region, reported revenue and share of total revenue. MIT licensed, by [MetricsHour](https://metricshour.com/).
+
+Dataset page: [metricshour.com/research/datasets/geo-revenue](https://metricshour.com/research/datasets/geo-revenue/)
+
+CSV downloads: [geographic revenue breakdowns](https://metricshour-open-data.s3.amazonaws.com/sec_edgar_geographic_revenue_breakdowns.csv), [summary](https://metricshour-open-data.s3.amazonaws.com/sec_edgar_geographic_revenue_summary.csv). Also on [Zenodo](https://doi.org/10.5281/zenodo.24744819) and [Figshare](https://doi.org/10.6084/m9.figshare.35233993). Parser: [edgar-geo-revenue](https://github.com/Metricshour/edgar-geo-revenue).
