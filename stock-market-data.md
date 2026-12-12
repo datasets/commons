@@ -3,7 +3,7 @@ title: Stock Market Data
 description: Find and Explore ready-to-use Stock Market Datasets.
 keywords: stock data, s&p 500, finance vix, oil prices, natural gas prices, gold prices, nyse listings, nasdaq listings, sec edgar, geographic revenue, segment reporting
 date: 2018-06-07
-modified: 2026-12-11
+modified: 2026-12-12
 ---
 
 ## S&P 500 companies
@@ -62,8 +62,9 @@ Monthly gold prices since 1950 in USD (London market). Data is sourced from the 
 
 ## SEC EDGAR Geographic Revenue Breakdowns
 
-Geographic revenue breakdowns for 389 US-listed companies, FY2023 to FY2026, parsed from SEC EDGAR 10-K and 20-F filings (XBRL): 9,521 revenue lines with company, fiscal year, country or region, reported revenue and share of total revenue. MIT licensed, by [MetricsHour](https://metricshour.com/). Source: SEC EDGAR. Note: GM and GLW are partial in the current dataset, with FY2025 rows only (GM: United States / Non-U.S.; GLW: region rows), so their history is incomplete.
+Geographic revenue breakdowns for 410 US-listed companies, FY2023 to FY2026, parsed from SEC EDGAR 10-K and 20-F filings (XBRL, 393 companies from 10-K filings and 17 from 20-F filings): 9,605 revenue lines with company, fiscal year, country or region, reported revenue and share of total revenue. MIT licensed, by [MetricsHour](https://metricshour.com/). Source: SEC EDGAR. Note: GM and GLW are partial in the current dataset, with FY2025 rows only (GM: United States / Non-U.S.; GLW: region rows), so their history is incomplete.
 
 Dataset page: [metricshour.com/research/datasets/geo-revenue](https://metricshour.com/research/datasets/geo-revenue/)
 
-CSV downloads: [geographic revenue breakdowns](https://metricshour-open-data.s3.amazonaws.com/sec_edgar_geographic_revenue_breakdowns.csv), [summary](https://metricshour-open-data.s3.amazonaws.com/sec_edgar_geographic_revenue_summary.csv). Also on [Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-geographic-revenue-v2), [Zenodo](https://doi.org/10.5281/zenodo.24744818) (concept DOI 10.5281/zenodo.24744818, latest version DOI [10.5281/zenodo.25118993](https://doi.org/10.5281/zenodo.25118993)) and [Figshare](https://doi.org/10.6084/m9.figshare.35233993). Parser: [edgar-geo-revenue](https://github.com/Metricshour/edgar-geo-revenue).
+CSV downloads: [geographic revenue breakdowns](https://metricshour-open-data.s3.amazonaws.com/sec_edgar_geographic_revenue_breakdowns.csv), [summary](https://metricshour-open-data.s3.amazonaws.com/sec_edgar_geographic_revenue_summary.csv). Also on [Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-geographic-revenue-v2), [Zenodo](https://doi.org/10.5281/zenodo.24744818) (concept DOI 10.5281/zenodo.24744818) and [Figshare](https://doi.org/10.6084/m9.figshare.35233993). Parser: [edgar-geo-revenue](https://github.com/Metricshour/edgar-geo-revenue).
+
