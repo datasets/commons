@@ -59,3 +59,9 @@ Time series of major Natural Gas Prices including US Henry Hub. Data comes from 
 Monthly gold prices since 1950 in USD (London market). Data is sourced from the Bundesbank:
 
 [core/gold-prices](https://datahub.io/core/gold-prices)
+
+## Implied free-cash-flow growth vs five-year record (204 large US companies)
+
+For 204 large US-listed companies in 11 sectors: the yearly free-cash-flow growth over the next ten years that each company's market value implies (a reverse discounted cash flow), next to the growth it delivered over its last five fiscal years and the gap between the two. Derived metrics only, CSV with a Frictionless Data package, CC BY 4.0, dated snapshots; DOI 10.5281/zenodo.25102063:
+
+[anaksedat-sudo/moonshotscore-methodology/datasets/implied-growth](https://github.com/anaksedat-sudo/moonshotscore-methodology/tree/main/datasets/implied-growth)
