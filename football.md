@@ -29,6 +29,7 @@ _Where's the open football data?_
 
 - [openfootball/world-cup :octocat:](https://github.com/openfootball/world-cup)
 - [World Cup 2026 Tour Dataset and API](https://ay-worldcup2026.zeabur.app/dataset) - 2026 World Cup fixtures with CSV, JSONL, calendar feed, OpenAPI, and a free local-time JSON API ([docs](https://ay-worldcup2026.zeabur.app/developers))
+- [KickoffList - Women's World Cup 2027 fan guide](https://kickofflist.com/womens-world-cup-2027/) - Full 64-match schedule (24 June - 25 July 2027, Brazil) with final-draw group tables, an [ICS calendar download](https://kickofflist.com/womens-world-cup-2027/calendar.ics), key dates and ticket info; unofficial independent fan guide
 - [lsv/fifa-worldcup-2018 :octocat:](https://github.com/lsv/fifa-worldcup-2018) - FIFA Worldcup 2018 - json data (The data file will be updated within a hour after a match is over)
 - [kidehen/worldcup2014 :octocat:](https://github.com/kidehen/worldcup2014) - World cup data
 - [estiens/world_cup_json :octocat:](https://github.com/estiens/world_cup_json) - rails backend for a scraper that outputs World Cup data as JSON
