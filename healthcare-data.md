@@ -30,3 +30,7 @@ The [California Assisted Living Waiver county tracker](https://californiacarecom
 ## US Healthcare Job Postings and Posted Pay
 
 [US healthcare job postings and posted pay](https://doi.org/10.5281/zenodo.23395728) - counts of open healthcare jobs by job type, employer and state, with the hourly pay employers post, read from the career sites of about 270 US hospitals and health systems (snapshot of 15 October 2026). CSV, CC BY 4.0. Published by the CareJobs.Now job board, which also serves daily figures as a free JSON API with no key ([roles.json](https://carejobs.now/roles.json), [pay.json](https://carejobs.now/pay.json)).
+
+## Health Vietnam Clinical Reference & Knowledge Graph
+
+[Health Vietnam clinical reference and multilingual knowledge graph](https://doi.org/10.5281/zenodo.25181432) — structured health topic taxonomies, reference ranges, and evidence-linked clinical/nutrition methodology across 8 live Southeast Asian language editions (`vi`, `en`, `zh`, `km`, `lo`, `my`, `th`, `id`) plus 7 global reference gateways (15 languages total). CC BY 4.0. Maintained in the [companion open repository](https://github.com/healthvietnam/healthvietnam.com), which also exposes a zero-auth read-only Remote MCP endpoint (`https://healthvietnam.com/mcp`) for 37 stateless clinical and WHO Asia-Pacific anthropometric calculators.
