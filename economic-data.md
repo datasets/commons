@@ -73,4 +73,4 @@ The [permittimelines dataset](https://github.com/asafichaki/permittimelines) mea
 
 ## Job Repost and Ghost Jobs Open Dataset
 
-The [Job Repost & Ghost Jobs Open Dataset](https://github.com/urbanodx/job-repost-tracker-data) measures how often active job ads return after an earlier ad at the same employer closed under a different requisition ID, plus listing longevity at 30, 60, and 90+ days. Updated weekly from 675,000+ active roles across 12 ATS platforms and public employment feeds, broken down by platform, role group, and country. Published under CC BY 4.0 with reproducible update scripts, UTF-8 CSV and JSON exports, documented methodology caveats, and a [live interactive table](https://jobsdato.com/data/ghost-jobs-and-reposts).
+The [Job Repost & Ghost Jobs Open Dataset](https://github.com/urbanodx/job-repost-tracker-data) measures how often job ads come back after an earlier ad at the same employer has closed, and how long listings stay up (30, 60 and 90+ days). Updated weekly from about 675,000 active roles on 12 hiring platforms and public job feeds, by platform, role group and country. CC BY 4.0; CSV and JSON.

@@ -62,7 +62,7 @@ Monthly gold prices since 1950 in USD (London market). Data is sourced from the 
 
 ## SEC EDGAR Geographic Revenue Breakdowns
 
-Geographic revenue breakdowns for 410 US-listed companies, FY2023 to FY2026, parsed from SEC EDGAR 10-K and 20-F filings (XBRL, 393 companies from 10-K filings and 17 from 20-F filings): 9,919 revenue lines with company, fiscal year, country or region, reported revenue and share of total revenue. MIT licensed, by [MetricsHour](https://metricshour.com/). Source: SEC EDGAR. Note: GM and GLW are partial in the current dataset, with FY2025 rows only (GM: United States / Non-U.S.; GLW: region rows), so their history is incomplete.
+Revenue by country or region for 410 US-listed companies, fiscal 2023 to 2026, parsed from their 10-K and 20-F filings on SEC EDGAR: about 10,000 revenue lines, each with its share of the company's total. Made by [MetricsHour](https://metricshour.com/); MIT licence.
 
 Dataset page: [metricshour.com/research/datasets/geo-revenue](https://metricshour.com/research/datasets/geo-revenue/)
 
