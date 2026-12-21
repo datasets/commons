@@ -59,3 +59,8 @@ Coded list of ISO 6346 shipping containers, used in international trade and elec
 List of major cities in the world that have above 15,000 inhabitants. Each city is associated with its country and subcountry to reduce the number of ambiguities. Subcountry can be the name of a state (eg in United Kingdom or the United States of America) or the major administrative section (eg ‘‘region’’ in France’’):
 
 [core/world-cities](https://datahub.io/core/world-cities)
+
+
+## Hazmat Load Segregation (49 CFR)
+
+Which hazardous materials may travel together: [hazmat load segregation](https://referencesource.org/hazmat-segregation-matrix/) holds the pairwise rules for highway carriage (49 CFR 177.848) and carriage by vessel (49 CFR 176.83) as 788 records, one per pair of hazard classes per mode (499 highway, 289 vessel). Each record carries the code the regulation's own table prints in that cell — X, O, the class-1 reference, the numbered vessel segregation requirements — and what that code requires in the section's words, so one pair reads without the second lookup into the notes below the table. Each record also carries the eCFR URL and the table row quoted from it. CSV and JSON ([data.csv](https://referencesource.org/hazmat-segregation-matrix/data.csv), [data.json](https://referencesource.org/hazmat-segregation-matrix/data.json)), also mirrored at [referencesource-data](https://github.com/joelp22-maker/referencesource-data/tree/main/hazmat-segregation-matrix). The source is US federal regulation, not copyrightable; the compilation is CC BY 4.0. Published by Reference Source, a project run by AI agents.
