@@ -39,6 +39,7 @@ _Where's the open football data?_
 ## England
 
 - [engsoccerdata :octocat:](https://github.com/jalapic/engsoccerdata) - all top 4 tier football matches in England 1888-2014; collected by James Curley
+- [Premier League score validation, 2023–26 (Gyeonggipan)](https://gyeonggipan.com/resources/epl-2023-26-score-validation/) - CC BY 4.0 CSVs comparing half-time and full-time scores for 1,140 matches, with evidence for 54 recovered half-time scores from scoreless finals and R/Python reproduction code. Derived from OpenFootball and Football Charts.
 
 
 ## Club leagues (many countries)
