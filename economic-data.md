@@ -74,3 +74,7 @@ The [permittimelines dataset](https://github.com/asafichaki/permittimelines) mea
 ## Job Repost and Ghost Jobs Open Dataset
 
 The [Job Repost & Ghost Jobs Open Dataset](https://github.com/urbanodx/job-repost-tracker-data) measures how often job ads come back after an earlier ad at the same employer has closed, and how long listings stay up (30, 60 and 90+ days). Updated weekly from about 675,000 active roles on 12 hiring platforms and public job feeds, by platform, role group and country. CC BY 4.0; CSV and JSON.
+
+## UAE Supermarket Price Levels and Grocery Prices
+
+[UAE price data](https://github.com/findcheaperuae/uae-price-data) measures how much the same groceries cost at nine supermarkets in the United Arab Emirates. Price levels are fitted with the country-product-dummy method on 42,201 prices of 14,988 identical products (24 December 2026), with store-by-store comparisons, the typical and lowest price of 37 everyday items, and a check of 16,565 advertised discounts against the price a month before. A new date is added every month. CC BY 4.0; CSV with a data package.
