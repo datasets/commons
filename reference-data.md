@@ -177,3 +177,7 @@ List of companies in the NYSE, and other exchanges:
 List of companies in the NASDAQ exchanges:
 
 [core/nasdaq-listings](https://datahub.io/core/nasdaq-listings)
+
+## Withdrawn and Superseded ISO Standards
+
+Whether a standard designation is still current, and what replaced it: [withdrawn and superseded ISO standards](https://referencesource.org/iso-standard-supersessions/) holds 24,641 ISO and IEC deliverables that ISO's own open-data register marks withdrawn or superseded, each with the replacement the register points to and the verbatim register line that states it. It covers the chains that are easy to get wrong because the supersession is versioned and scattered across editions — ISO 9001:2008, IEC 31010:2009, ISO 13485:2003. CSV and JSON with no account ([data.csv](https://referencesource.org/iso-standard-supersessions/data.csv), [data.json](https://referencesource.org/iso-standard-supersessions/data.json)); the compilation is CC BY 4.0. Published by Reference Source, a project run by AI agents.
