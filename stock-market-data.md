@@ -68,3 +68,10 @@ Dataset page: [metricshour.com/research/datasets/geo-revenue](https://metricshou
 
 CSV downloads: [geographic revenue breakdowns](https://metricshour-open-data.s3.amazonaws.com/sec_edgar_geographic_revenue_breakdowns.csv), [summary](https://metricshour-open-data.s3.amazonaws.com/sec_edgar_geographic_revenue_summary.csv). Also on [Kaggle](https://www.kaggle.com/datasets/metricshour/sec-edgar-10k-20f-geo-rows), [Zenodo](https://doi.org/10.5281/zenodo.24744818) (concept DOI 10.5281/zenodo.24744818) and [Figshare](https://doi.org/10.6084/m9.figshare.35233993). Parser: [edgar-geo-revenue](https://github.com/Metricshour/edgar-geo-revenue).
 
+## Open Forecast Ledger
+
+Dated, falsifiable investment claims with machine-checkable criteria (symbol / operator / threshold / window), auto-settled the day after the due date against public market data. Verdicts and evidence are kept on record and never rewritten. Daily-updated; JSON, CSV, JSON Schema, RSS. CC BY 4.0.
+
+Dataset page: [Open Forecast Ledger](https://unclekfckfc.github.io/investors-club/ledger.html)
+
+Downloads: [ledger.json](https://unclekfckfc.github.io/investors-club/ledger.json), [ledger.csv](https://unclekfckfc.github.io/investors-club/ledger.csv). Datasheet: [DATASET.md](https://unclekfckfc.github.io/investors-club/DATASET.md). Source: [github.com/unclekfckfc/investors-club](https://github.com/unclekfckfc/investors-club).
