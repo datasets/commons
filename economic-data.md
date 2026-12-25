@@ -74,3 +74,7 @@ The [permittimelines dataset](https://github.com/asafichaki/permittimelines) mea
 ## Job Repost and Ghost Jobs Open Dataset
 
 The [Job Repost & Ghost Jobs Open Dataset](https://github.com/urbanodx/job-repost-tracker-data) measures how often job ads come back after an earlier ad at the same employer has closed, and how long listings stay up (30, 60 and 90+ days). Updated weekly from about 675,000 active roles on 12 hiring platforms and public job feeds, by platform, role group and country. CC BY 4.0; CSV and JSON.
+
+## Economic freedom and youth rights
+
+The [Global Liberty Index](https://doi.org/10.5281/zenodo.25167710) and [Youth Rights Index](https://doi.org/10.5281/zenodo.25167772) cover 184 jurisdictions. [Paired scores and ranks](https://mycroftroark.github.io/youth-rights-index/freedom-and-youth.csv) join by `iso3` to the [legal data](https://mycroftroark.github.io/youth-rights-index/GLI_Youth_Legal_2026.csv). Work entry, employment contracts and control of earnings have separate scores. CSV, 2026.2 edition. Original scores under CC BY 4.0.
