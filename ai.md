@@ -8,6 +8,8 @@ modified: 2026-12-07
 
 Artificial intelligence has become one of the defining technological forces of our era. This collection brings together datasets tracking the progress of AI — from historical adoption curves and compute scaling to model capability benchmarks and economic impact indicators.
 
+For how fast AI is improving (model scores, test difficulty, computing power and chips), see [AI Progress](https://datahub.io/collections/ai-progress).
+
 ## Datasets on DataHub
 
 ### AI Models & Capabilities

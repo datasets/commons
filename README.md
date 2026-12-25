@@ -6,6 +6,7 @@ Home page for awesome collections is located in the [awesome-data](https://githu
 
 ## Collections
 
+* [AI Progress](https://datahub.io/collections/ai-progress)
 * [Air Pollution data](https://datahub.io/collections/air-pollution)
 * [Bibliographic data](https://datahub.io/collections/bibliographic-data)
 * [Broadband data](https://datahub.io/collections/broadband)
