@@ -3,7 +3,7 @@ title: "AI Progress: How Fast Is It Going?"
 description: Datasets for judging how fast AI is improving. Model scores, test difficulty, length of jobs, computing power, chips and the cost of computing.
 keywords: ai progress, ai acceleration, ai capabilities index, ai benchmarks, training compute, ai chips, cost of computing
 date: 2026-12-24
-modified: 2026-12-24
+modified: 2026-12-25
 ---
 
 Is AI getting better faster? It depends what you measure. Some of these datasets track what AI can do. Others track what goes into making it: computing power, chips and money.
@@ -12,7 +12,7 @@ Is AI getting better faster? It depends what you measure. Some of these datasets
 
 * [Epoch Capabilities Index](https://datahub.io/core/ai-capabilities-index): one score for each of nearly 300 AI models, worked out from dozens of tests. The best place to start. Updated weekly.
 * [AI benchmark difficulty](https://datahub.io/core/ai-benchmark-difficulty): how hard each of those tests is, on the same scale as the models' scores. Updated weekly.
-* [METR time horizons](https://datahub.io/commons/metr-time-horizons): the longest software job each leading model has an even chance of finishing, measured by how long it takes a person. METR no longer updates it.
+* [METR time horizons](https://datahub.io/commons/metr-time-horizons): the longest software job each leading model has an even chance of finishing, measured by how long it takes a person. METR added harder tests in November 2026; those results aren't in this copy.
 * [AI Science Tracker](https://datahub.io/commons/ai-science-tracker): scientific results reached with AI's help, and how each was tested.
 
 ## What goes into it
