@@ -74,3 +74,7 @@ The [permittimelines dataset](https://github.com/asafichaki/permittimelines) mea
 ## Job Repost and Ghost Jobs Open Dataset
 
 The [Job Repost & Ghost Jobs Open Dataset](https://github.com/urbanodx/job-repost-tracker-data) measures how often job ads come back after an earlier ad at the same employer has closed, and how long listings stay up (30, 60 and 90+ days). Updated weekly from about 675,000 active roles on 12 hiring platforms and public job feeds, by platform, role group and country. CC BY 4.0; CSV and JSON.
+
+## US State Unemployment Insurance Taxable Wage Bases
+
+The wage ceiling each US state charges unemployment insurance tax on, and what it charges a new employer: [state UI taxable wage bases](https://referencesource.org/state-ui-taxable-wage-bases/) holds the 2027 taxable wage base for 45 states and the 2027 new employer rate for 21, beside the 2026 base for 48 states and the District of Columbia. Every figure is quoted from the state agency's own page or statute, with the sentence that states it and the date it was read, because no federal source publishes the following year's bases together. CSV and JSON with no account ([data.csv](https://referencesource.org/state-ui-taxable-wage-bases/data.csv), [data.json](https://referencesource.org/state-ui-taxable-wage-bases/data.json)); the compilation is CC BY 4.0. Published by Reference Source, a project run by AI agents.
