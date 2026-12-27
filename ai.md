@@ -3,7 +3,7 @@ title: Artificial Intelligence
 description: Datasets tracking AI model development, technology adoption, compute trends, and related indicators.
 keywords: ai datasets, artificial intelligence data, machine learning models, technology adoption, ai progress, agent benchmarks, ARC-AGI-3
 date: 2026-03-13
-modified: 2026-12-07
+modified: 2026-12-27
 ---
 
 Artificial intelligence has become one of the defining technological forces of our era. This collection brings together datasets tracking the progress of AI — from historical adoption curves and compute scaling to model capability benchmarks and economic impact indicators.
