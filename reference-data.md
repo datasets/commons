@@ -124,6 +124,12 @@ This data provides the details of the membership by states to WIPO administered 
 
 [core/membership-to-copyright-treaties](https://datahub.io/core/membership-to-copyright-treaties)
 
+### Call recording consent laws
+
+[Superscribe's dataset](https://github.com/Siim/call-recording-laws-dataset) covers 84 jurisdictions (50 US states, Washington, DC, and 33 countries). It lists one-party or all-party consent for recording your own calls, with exceptions, statutory references and confidence ratings. The compilation (CC BY 4.0) was prepared with AI assistance and has not been reviewed by a lawyer.
+
+Match `slug` in [jurisdictions.csv](https://raw.githubusercontent.com/Siim/call-recording-laws-dataset/main/data/jurisdictions.csv) to `jurisdiction` in [sources.csv](https://raw.githubusercontent.com/Siim/call-recording-laws-dataset/main/data/sources.csv) (402 entries). The [JSON file](https://raw.githubusercontent.com/Siim/call-recording-laws-dataset/main/data/jurisdictions.json) includes the sources for each jurisdiction.
+
 ### List of FIPS
 
 List of FIPS (Federal Information Processing Standards) region codes:
