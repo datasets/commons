@@ -77,4 +77,4 @@ The [Job Repost & Ghost Jobs Open Dataset](https://github.com/urbanodx/job-repos
 
 ## Economic freedom and youth rights
 
-The [Global Liberty Index](https://doi.org/10.5281/zenodo.25167710) and [Youth Rights Index](https://doi.org/10.5281/zenodo.25167772) cover 184 jurisdictions. [Paired scores and ranks](https://mycroftroark.github.io/youth-rights-index/freedom-and-youth.csv) join by `iso3` to the [legal data](https://mycroftroark.github.io/youth-rights-index/GLI_Youth_Legal_2026.csv). Work entry, employment contracts and control of earnings have separate scores. CSV, 2026.2 edition. Original scores under CC BY 4.0.
+The [Global Liberty Index](https://doi.org/10.5281/zenodo.25167710) and [Youth Rights Index](https://doi.org/10.5281/zenodo.25167772) cover 184 jurisdictions. [Paired scores and ranks](https://mycroftroark.github.io/youth-rights-index/freedom-and-youth.csv) join by `iso3` to the [legal data from the same snapshot](https://mycroftroark.github.io/youth-rights-index/study-inputs/data/GLI_Youth_Legal_2026.csv). Work entry, employment contracts and control of earnings have separate scores. CSV, 2026.2 edition. Original scores under CC BY 4.0.
