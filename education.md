@@ -23,3 +23,9 @@ CIRP survey of the american freshmen conducted in 2014. Contains student’s opi
 Lifetime return-on-investment estimates for ~29,400 US bachelor's programs across ~1,660 institutions, combining FREOPP program-level ROI, IPEDS costs, and BEA regional price parities. 5 CSVs with datapackage.json, CC BY 4.0, Zenodo DOI 10.5281/zenodo.21351603:
 
 [thomasthinks/college-roi-data](https://github.com/thomasthinks/college-roi-data)
+
+## SAT and ACT Score Submission by College
+
+First-year students with an SAT or ACT score at 2,163 US four-year colleges, fall 2014 to 2024, from the federal IPEDS admissions files. 19,563 rows, 2 CSVs with datapackage.json, CC BY 4.0:
+
+[lukefinigan/sat-act-submission-by-college](https://github.com/lukefinigan/sat-act-submission-by-college)
