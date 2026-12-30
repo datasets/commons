@@ -36,3 +36,4 @@ There are a variety of machine-learning datasets on the DataHub under the @machi
 * [TU Berlin/ MLdata.org](http://mldata.org/repository/data/)
 * [AWS Public Datasets](https://aws.amazon.com/public-datasets/)
 * [BigQuery Public Datasets](https://cloud.google.com/bigquery/public-data/)
+* [Thordata Multilingual OCR Region Length Preview](https://www.modelscope.ai/datasets/flora-thordata/multilingual-ocr-region-length) - 1,477 OCR text-region records with geometry features, 11 language collections, and normalized text length target.
