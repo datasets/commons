@@ -8,6 +8,11 @@ modified: 2018-06-06
 
 Data on inter-state conflicts, international relations and other correlates of war including war-related deaths and injuries.
 
+## Stories from the data
+
+- [How many nuclear weapons are there, and is the number rising?](https://datahub.io/blog/nuclear-warheads-rising): The world had about 12,000 nuclear warheads in 2026, a sixth of the 1986 peak.
+- [How much military aid has the West given Ukraine?](https://datahub.io/blog/west-military-aid-ukraine): Military aid to Ukraine has reached almost €200 billion since 2022, counting weapons still to arrive.
+
 ## Uppsala Conflict Data Program (UCDP) dataset
 
 A whole variety of datasets on armed conflicts 1946-present

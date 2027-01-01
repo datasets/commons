@@ -10,6 +10,12 @@ Artificial intelligence has become one of the defining technological forces of o
 
 For how fast AI is improving (model scores, test difficulty, computing power and chips), see [AI Progress](https://datahub.io/collections/ai-progress).
 
+## Stories from the data
+
+- [How big a job can AI do now? METR's time horizons explained](https://datahub.io/blog/how-big-a-job-can-ai-do): On METR's harder tests, the best AI of September 2026 could do a computer job that takes a person about 40 hours. In 2019 it was three seconds. The catch: it's right only half the time.
+- [Is AI replacing junior developers? What US payrolls show](https://datahub.io/blog/junior-dev-hiring): Since ChatGPT arrived, US firms on ADP's payroll have shed young software developers and added older ones. By November 2026 ages 22 to 25 were down 15%, and every group over 30 was up.
+- [Is Stack Overflow dead, and did ChatGPT kill it?](https://datahub.io/blog/stack-overflow-collapse): Programmers asked Stack Overflow 207,000 questions in March 2014 and about 840 in October 2026. ChatGPT is the obvious suspect, but the questions were drying up years before it arrived.
+
 ## Datasets on DataHub
 
 ### AI Models & Capabilities

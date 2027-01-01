@@ -12,6 +12,11 @@ More specifically: Real income changes by quintile (plus top 5% and top 1%) in l
 
 An: check out this dataset - https://datahub.io/core/household-income-us-historical
 
+## Stories from the data
+
+- [Extreme poverty was ending. Why has it stalled?](https://datahub.io/blog/poverty-stall): For a generation the share of people living on less than $3 a day fell by about a point a year. In the seven years since 2019 it has fallen by one point in all.
+- [What would the minimum wage be if it kept up with inflation?](https://datahub.io/blog/frozen-minimum-wage): The US federal minimum wage would be about $11.40 an hour if $7.25 had kept the buying power it had in July 2009. To match its 1968 peak it would be about $15.80.
+
 ## World Inequality Database
 
 https://wid.world/

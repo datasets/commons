@@ -8,6 +8,10 @@ modified: 2018-06-12
 
 What are the most important "general" datasets to have on climate change?
 
+## Stories from the data
+
+- [Arctic sea ice: the 20 lowest summers are the last 20](https://datahub.io/blog/arctic-sea-ice): Every summer since 2007 has left less sea ice in the Arctic than any summer in the satellite records before then. In 2026 it shrank to 4.60 million km², tied for 10th lowest.
+
 ## Policy
 
 * Country or sub-region commitments (e.g. emission amounts, cuts, temperature targets)

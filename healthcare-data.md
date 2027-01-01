@@ -6,6 +6,11 @@ date: 2018-06-07
 modified: 2026-07-18
 ---
 
+## Stories from the data
+
+- [Why do the Japanese live five years longer than Americans?](https://datahub.io/blog/us-japan-life-gap): Life expectancy is 84 in Japan and 79 in America. Heart disease is the biggest single reason, worth about a year and a half. Overdoses, road deaths and murder add another year.
+- [Why are overdose deaths falling in America?](https://datahub.io/blog/overdose-falling): US overdose deaths are down two fifths in under three years, from 112,000 a year to 66,000. Almost all of the fall is fentanyl, and it moved from east to west.
+
 ## Costs assosiated with DNA sequencing since 2001
 
 DNA Sequencing Costs:

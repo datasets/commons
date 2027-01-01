@@ -6,6 +6,11 @@ date: 2018-06-07
 modified: 2026-12-12
 ---
 
+## Stories from the data
+
+- [The S&P 500 since 1871, with and without inflation](https://datahub.io/blog/150-years-of-the-s-p-500-what-the-data-really-shows): The S&P 500 has gone from under 5 points in 1871 to more than 7,000. Take out inflation and the climb is far smaller: after the late 1960s, prices took more than two decades to get ahead for good.
+- [iPhone sales by year: how it became half of Apple](https://datahub.io/blog/iphone-half-of-apple): Apple sold 125 million iPhones in fiscal 2012 and 231 million in 2015, and stopped giving the number after 2018. The money kept coming: a record $254 billion in fiscal 2026.
+
 ## S&P 500 companies
 
 List of companies in the S&P 500 (Standard and Poor’s 500). The S&P 500 is a free-float, capitalization-weighted index of the top 500 publicly listed stocks in the US (top 500 by market cap). The dataset includes a list of all the stocks contained therein:

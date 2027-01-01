@@ -8,6 +8,12 @@ modified: 2026-12-04
 
 On this page, we summarize all available economic data (or economic statistics) on DataHub. Users can find various examples of economic indicators or explore data by country. The page is curated and updated on regular basis so don't forget to bookmark it!
 
+## Stories from the data
+
+- [US debt interest now costs more than national defense](https://datahub.io/blog/us-interest-vs-defense-2026): Interest on the US debt passed defense spending in 2024, for the first time in records going back to 1940. In 2021 it was less than half as much.
+- [What would the minimum wage be if it kept up with inflation?](https://datahub.io/blog/frozen-minimum-wage): The US federal minimum wage would be about $11.40 an hour if $7.25 had kept the buying power it had in July 2009. To match its 1968 peak it would be about $15.80.
+- [Extreme poverty was ending. Why has it stalled?](https://datahub.io/blog/poverty-stall): For a generation the share of people living on less than $3 a day fell by about a point a year. In the seven years since 2019 it has fallen by one point in all.
+
 ## Basic economic data
 
 Following datasets can be considered as basic economic indicators:
