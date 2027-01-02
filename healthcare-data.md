@@ -3,7 +3,7 @@ title: Health Care Data
 description: Ready-to-use datasets on DataHub about Health Care.
 keywords: Healthcare, DNA Sequencing Costs, Pharmaceutical Drug Spending by countries and Data Analytics, Medicare, Medicaid, Assisted Living Waiver, California
 date: 2018-06-07
-modified: 2026-07-18
+modified: 2026-12-31
 ---
 
 ## Stories from the data
@@ -35,3 +35,7 @@ The [California Assisted Living Waiver county tracker](https://californiacarecom
 ## US Healthcare Job Postings and Posted Pay
 
 [US healthcare job postings and posted pay](https://doi.org/10.5281/zenodo.23395728) - counts of open healthcare jobs by job type, employer and state, with the hourly pay employers post, read from the career sites of about 270 US hospitals and health systems (snapshot of 15 October 2026). CSV, CC BY 4.0. Published by the CareJobs.Now job board, which also serves daily figures as a free JSON API with no key ([roles.json](https://carejobs.now/roles.json), [pay.json](https://carejobs.now/pay.json)).
+
+## Australian Private Health Insurance, Medicare MBS and Ambulance Fees
+
+[Australian private health insurance, Medicare MBS and ATO MLS open datasets](https://healthcovercompare.com.au/open-data/) cover all 47 Australian health fund brands (30 APRA-registered insurers and 17 white-label brands mapped to their underwriters), 90 Medicare Benefits Schedule (MBS) items with 2027 Safety Net thresholds, 8-state emergency ambulance fee schedules, private hospital agreements, and 12 OSHC/OVHC visa health cover providers. Derived from official Australian Government PrivateHealth.gov.au (PHIS), PHIO, ATO and MBS Online public schedules (CC BY 3.0 AU). Downloadable CSV and JSON files, Frictionless `datapackage.json`, and schema docs are mirrored in the [companion open-data repository](https://github.com/healthcovercompare/australian-health-insurance-open-data) and served via a keyless JSON API ([au-47-health-funds-2026.json](https://healthcovercompare.com.au/open-data/au-47-health-funds-2026.json), [au-medicare-mbs-2027-summary.json](https://healthcovercompare.com.au/open-data/au-medicare-mbs-2027-summary.json)).
