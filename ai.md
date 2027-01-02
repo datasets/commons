@@ -34,6 +34,7 @@ For how fast AI is improving (model scores, test difficulty, computing power and
 
 ## External Resources
 
+* [ChatGPT mentions of storefront listings](https://doi.org/10.6084/m9.figshare.35535304) — 58 aggregate CSV rows covering 2,335 sampled Google Maps listings, ten US cities and four storefront categories, checked against 400 ChatGPT answers on December 14, 2026. Counts and denominators for descriptive city/category comparisons; published by Tokino under CC BY 4.0. [Method and original CSV](https://tokino.ai/study/storefront).
 * [Epoch AI Research](https://epochai.org/) — Quantitative research on AI timelines, compute trends, and model capabilities.
 * [AI Index Report (Stanford HAI)](https://aiindex.stanford.edu/) — Annual report covering AI progress across research, economy, education, and policy.
 * [Our World in Data — AI](https://ourworldindata.org/artificial-intelligence) — Accessible charts on AI adoption, capabilities, and societal impact.
