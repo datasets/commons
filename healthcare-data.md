@@ -35,3 +35,7 @@ The [California Assisted Living Waiver county tracker](https://californiacarecom
 ## US Healthcare Job Postings and Posted Pay
 
 [US healthcare job postings and posted pay](https://doi.org/10.5281/zenodo.23395728) - counts of open healthcare jobs by job type, employer and state, with the hourly pay employers post, read from the career sites of about 270 US hospitals and health systems (snapshot of 15 October 2026). CSV, CC BY 4.0. Published by the CareJobs.Now job board, which also serves daily figures as a free JSON API with no key ([roles.json](https://carejobs.now/roles.json), [pay.json](https://carejobs.now/pay.json)).
+
+## Work Accidents by State in Mexico
+
+[Work accidents by state in Mexico](https://guiaepp.mx/accidentes-de-trabajo-por-estado) - work accidents per 100 insured workers in the 32 Mexican states, 2024 and 2025, with occupational illnesses and work accident deaths for 2025. Calculated from the 2025 statistical report of the Mexican Social Security Institute (IMSS). Page in Spanish with the method; [CSV](https://guiaepp.mx/datos/accidentes-de-trabajo-por-estado.csv), CC BY 4.0, also archived on [Zenodo](https://doi.org/10.5281/zenodo.25487868).
