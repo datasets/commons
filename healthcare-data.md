@@ -35,3 +35,7 @@ The [California Assisted Living Waiver county tracker](https://californiacarecom
 ## US Healthcare Job Postings and Posted Pay
 
 [US healthcare job postings and posted pay](https://doi.org/10.5281/zenodo.23395728) - counts of open healthcare jobs by job type, employer and state, with the hourly pay employers post, read from the career sites of about 270 US hospitals and health systems (snapshot of 15 October 2026). CSV, CC BY 4.0. Published by the CareJobs.Now job board, which also serves daily figures as a free JSON API with no key ([roles.json](https://carejobs.now/roles.json), [pay.json](https://carejobs.now/pay.json)).
+
+## Cockroaches in US Homes by Metro Area
+
+[Cockroaches in US homes by metro area](https://pestsorted.com/guides/cockroach-statistics-by-metro) - share of occupied homes with signs of cockroaches in the past year, for the US and 20 metro areas in 2023 and ten more metros in 2021, with 90% margins of error and a 2015 to 2023 comparison. Calculated from the American Housing Survey public use files (US Census Bureau and HUD). CSV: [2023](https://pestsorted.com/data/cockroaches-in-us-homes-by-metro-2023.csv), [2021](https://pestsorted.com/data/cockroaches-in-us-homes-by-metro-2021.csv), [2015 to 2023 change](https://pestsorted.com/data/cockroaches-in-us-homes-change-2015-2023.csv). CC BY 4.0. Published by PestSorted.
