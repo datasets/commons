@@ -1,9 +1,9 @@
 ---
 title: Economic Data
 description: A collection of economic indicators available on DataHub.
-keywords: economic statistics, examples of economic indicators, explore data by country, basic economic indicators, US economic data, UK economic data, World Bank data, building permits, ADU, housing construction, job reposts, labor market
+keywords: economic statistics, examples of economic indicators, explore data by country, basic economic indicators, US economic data, UK economic data, World Bank data, building permits, ADU, housing construction, job reposts, labor market, software development prices
 date: 2018-06-06
-modified: 2026-12-04
+modified: 2027-01-02
 ---
 
 On this page, we summarize all available economic data (or economic statistics) on DataHub. Users can find various examples of economic indicators or explore data by country. The page is curated and updated on regular basis so don't forget to bookmark it!
@@ -80,3 +80,7 @@ The [permittimelines dataset](https://github.com/asafichaki/permittimelines) mea
 ## Job Repost and Ghost Jobs Open Dataset
 
 The [Job Repost & Ghost Jobs Open Dataset](https://github.com/urbanodx/job-repost-tracker-data) measures how often job ads come back after an earlier ad at the same employer has closed, and how long listings stay up (30, 60 and 90+ days). Updated weekly from about 675,000 active roles on 12 hiring platforms and public job feeds, by platform, role group and country. CC BY 4.0; CSV and JSON.
+
+## Published Prices of Custom Software Development
+
+[Published Starting Prices for Custom Software Development](https://doi.org/10.5281/zenodo.25894103) summarises the prices that 586 software firms print on their own websites: 194 in the United States and 392 in 30 European countries, 944 prices recorded on 1 January 2027. Medians and quartiles for nine services (web and mobile applications, online stores, hourly rates, audits, support and others) by region, and for web applications and hourly rates by country. These are advertised starting prices, not final project costs, and smaller firms are over-represented. CC BY 4.0; three CSV files and a method note.
