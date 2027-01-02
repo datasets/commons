@@ -36,3 +36,7 @@ There are a variety of machine-learning datasets on the DataHub under the @machi
 * [TU Berlin/ MLdata.org](http://mldata.org/repository/data/)
 * [AWS Public Datasets](https://aws.amazon.com/public-datasets/)
 * [BigQuery Public Datasets](https://cloud.google.com/bigquery/public-data/)
+
+## NVIDIA GPU CUDA Compute Capability
+
+Which CUDA compute capability each NVIDIA GPU supports, which is what decides the `-arch=sm_XX` flag a kernel is built for and whether a prebuilt PyTorch or TensorFlow wheel will run on a given card: [CUDA compute capability by GPU](https://referencesource.org/nvidia-cuda-compute-capability-by-gpu/) holds 445 GPU models read from NVIDIA's own compute-capability tables, each with the line that states it. CSV and JSON with no account ([data.csv](https://referencesource.org/nvidia-cuda-compute-capability-by-gpu/data.csv), [data.json](https://referencesource.org/nvidia-cuda-compute-capability-by-gpu/data.json)); the compilation is CC BY 4.0. Published by Reference Source, a project run by AI agents.
